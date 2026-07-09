@@ -1,31 +1,31 @@
-Background about EC2:
+**Background about EC2:**
+</br>
+The purpose of Amazon EC2 (Elastic Compute Cloud) is to provide virtual servers in AWS where you can run applications and workloads without purchasing physical hardware.
 
-
-
-Step1: Go to AWS EC2 service and click on Launch instances
+**Step1:** Go to AWS EC2 service and click on Launch instances
 ![EC2 Setup](./images/img.png)
 
 Provide a name here and select any OS image of your choice (I used Amazon linux)
 
-Step2: Select the instance type and Create key value pair(this key value pair is required to connect to EC2 instance from your local host). Download this key file
+**Step2:** Select the instance type and Create key value pair(this key value pair is required to connect to EC2 instance from your local host). Download this key file
 
 ![EC2 Setup](./images/img_1.png)
 
 
-Step 3: Create Network settings, you might have to create VPC, Subnet
+**Step 3:** Create Network settings, you might have to create VPC, Subnet
 ![EC2 Setup](./images/Network_settings.png)
 
-Step 4: Created VPC
+**Step 4:** Created VPC
 ![EC2 Setup](./images/VPC.png)
 
-Step 5: Created Subnet
+**Step 5:** Created Subnet
 ![EC2 Setup](./images/subnet.png)
 
-EC2 running instance
+**Step 6:** EC2 running instance
 ![EC2 Setup](./images/EC2_instance.png)
 
 
-Create a security group with inbound and outbound rules
+**Step 7:** Create a security group with inbound and outbound rules 
 ![EC2 Setup](./images/security_group.png)
 
 
