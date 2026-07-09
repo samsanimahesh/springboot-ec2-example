@@ -2,7 +2,7 @@
 </br>
 The purpose of Amazon EC2 (Elastic Compute Cloud) is to provide virtual servers in AWS where you can run applications and workloads without purchasing physical hardware.
 
-**Step1:** Go to AWS EC2 service and click on Launch instances
+**Step1:** Go to AWS EC2 service and click on Launch instances <br>
 ![EC2 Setup](./images/img.png)
 
 Provide a name here and select any OS image of your choice (I used Amazon linux)
@@ -15,17 +15,17 @@ Provide a name here and select any OS image of your choice (I used Amazon linux)
 **Step 3:** Create Network settings, you might have to create VPC, Subnet
 ![EC2 Setup](./images/Network_settings.png)
 
-**Step 4:** Created VPC
+**Step 4:** Created VPC</br>
 ![EC2 Setup](./images/VPC.png)
 
-**Step 5:** Created Subnet
+**Step 5:** Created Subnet </br>
 ![EC2 Setup](./images/subnet.png)
 
-**Step 6:** EC2 running instance
-![EC2 Setup](./images/EC2_instance.png)
+**Step 6:** EC2 running instance </br>
+![EC2 Setup](./images/EC2_running.png)
 
 
-**Step 7:** Create a security group with inbound and outbound rules 
+**Step 7:** Create a security group with inbound and outbound rules </br>
 ![EC2 Setup](./images/security_group.png)
 
 
